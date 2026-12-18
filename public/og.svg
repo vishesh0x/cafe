@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#F6F1E2"/>
+  <rect y="612" width="1200" height="18" fill="#F2C94C"/>
+  <g transform="translate(88 132) scale(5.71875)">
+    <rect width="64" height="64" rx="16" fill="#173F2E"/>
+    <path d="M10 29 32 11l22 18" fill="none" stroke="#F2C94C" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M20 54V38a12 12 0 0 1 24 0v16" fill="none" stroke="#F6F1E2" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M32 27v5" stroke="#F6F1E2" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="32" cy="38" r="5.5" fill="#F2C94C"/>
+  </g>
+  <text x="515" y="252" font-family="Georgia, serif" font-size="82" font-weight="700" fill="#173F2E">Pesto &amp; Pine</text>
+  <text x="515" y="320" font-family="Helvetica, Arial, sans-serif" font-size="38" fill="#173F2E">Coffee, pesto and slow evenings</text>
+  <text x="515" y="372" font-family="Helvetica, Arial, sans-serif" font-size="38" fill="#173F2E">in Vijay Nagar, Indore</text>
+  <rect x="515" y="414" width="544" height="54" rx="27" fill="#173F2E"/>
+  <text x="543" y="450" font-family="Helvetica, Arial, sans-serif" font-size="29" fill="#F6F1E2">A concept sample by Virek Studio</text>
+</svg>

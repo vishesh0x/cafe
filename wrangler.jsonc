@@ -1,0 +1,22 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "pesto-and-pine",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "main": "@tanstack/react-start/server-entry",
+  "observability": { "enabled": true },
+  "vars": {
+    "ADMIN_USER": "demo",
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "pesto-and-pine",
+      // No database_id on purpose: Wrangler 4.45+ and Cloudflare git
+      // deploys provision the D1 database automatically on first deploy
+      // and write the id back. To bind an existing database instead, add
+      // its "database_id" here.
+      "migrations_dir": "migrations",
+    },
+  ],
+}

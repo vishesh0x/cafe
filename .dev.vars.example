@@ -1,0 +1,5 @@
+# Copy to .dev.vars for local development. Never commit .dev.vars.
+ADMIN_USER="demo"
+ADMIN_PASSWORD="pesto-demo"
+SESSION_SECRET="change-me-local-dev-secret"
+DEMO_RESET_SECRET="change-me-reset-secret"
